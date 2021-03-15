@@ -79,18 +79,31 @@ Put the source element at given coordinates/position
 
 Crop the source element to the rectangle (x1, y1, x2, y2)
 
-
 * `Rotate dest source angle`
 
 Rotate the source element of angle
 
 
+## IMAGE FUNCTIONS
+
 * `Image dest sourcefilename duration scale`
 
 Load an image scaled (0-1) and create a clip of a given duration
 
-
 * `ImageSequence dest sourcepattern duration`
+
+* `ImageSequenceZoomin dest sourcepicpattern durationeach`
+
+Like ImageSequence but with a zoom in effect in addition
+
+* `ImageSequenceZoomout dest sourcepicpattern durationeach`
+
+Like ImageSequenceZoomin but with a zoom out effect
+
+* `Logo dest source sourcepic duration scale position (start)`
+
+Put a logo on source from sourcepic at position, start time and scale
+
 
 Create a video clip from a series of picture matching a pattern like “Seq*.png” with a duration for each picture.
 
@@ -253,36 +266,24 @@ Create a video from source with a threshold effect
 
 Shake effect from source starting at start for duration with bgpicture 
 
-`EffectZoomZone dest picture x1 y1 x2 y2 dur1 dur2 color keep`
+* `EffectZoomZone dest picture x1 y1 x2 y2 dur1 dur2 color keep`
 
 Zoom dynamically in a picture on a zone for dur1 and stay for dur2 with a background color and keep (Boolean) previous zoom coordinates for 
 start
 
-`ReducingCircle dest source text start duration`
+* `ReducingCircle dest source text start duration`
 
 Create an effect at start of source for duration with a closing circle and text
 
-`Logo dest source sourcepic duration scale position (start)`
-
-Put a logo on source from sourcepic at position, start time and scale
-
-`NoiseClip dest duration`
+* `NoiseClip dest duration`
 
 Create a noisy video of a given duration
 
-`PictureInPicture dest source invideo title`
+* `PictureInPicture dest source invideo title`
 
 Create a picture in picture effect from source and invideo with a title
 
-`ImageSequenceZoomin dest sourcepicpattern durationeach`
-
-Like ImageSequence but with a zoom in effect in addition
-
-`ImageSequenceZoomout dest sourcepicpattern durationeach`
-
-Like ImageSequenceZoomin but with a zoom out effect
-
-`ColorClip dest color duration`
+* `ColorClip dest color duration`
 
 Create a clip of uniform color for a given duration
 
@@ -290,38 +291,37 @@ Create a clip of uniform color for a given duration
 
 ## TEXT FUNCTIONS
 
-`Text dest source text duration position (start) (rotate)`
+* `Text dest source text duration position (start) (rotate)`
 
 Put a _text_ on _source_ at _position_ and _start_ for _duration_ and with _rotate_ angle
 
-`TextBg dest source text duration position bgcolor (start) (rotate)`
+* `TextBg dest source text duration position bgcolor (start) (rotate)`
 
 Same than Text but with a background color
 
-`TextBgBottomSlide dest source text duration position bgcolor`
+* `TextBgBottomSlide dest source text duration position bgcolor`
 
 Create a text effect sliding from right to left
 
-`TextTypewriter destination source text position start duration`
+* `TextTypewriter destination source text position start duration`
 
 Create a typewritter effect with sound
 
-`TextVortex dest source text position start duration`
+* `TextVortex dest source text position start duration`
 
 Create a text vortext effect, same parameters with different effects for TextVortexout, TextCascade, TextArrive.
 
-`TextCountDown dest source start duration position`
+* `TextCountDown dest source start duration position`
 
 Create a text count down effect
 
-`TextCount dest1 source start end duration position`
+* `TextCount dest1 source start end duration position`
 
 Create a text counting effect
 
-`TextTimeCode dest source prefix start end position`
+* `TextTimeCode dest source prefix start end position`
 
 Create a time code effect on the video
-
 
 
 ## FINAL VIDEO CREATION FUNCTIONS
