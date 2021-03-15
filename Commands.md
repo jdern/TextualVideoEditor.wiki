@@ -4,7 +4,7 @@
 
 * Position: Can be like (“top”,”left”) or (0,0)
 
-* Time: Can be a value in seconds or a time code hh:mm:ss or clipduration (meaning that it will be replaced by the clip duration) 
+* Time: Can be a value in seconds or a time code hh:mm:ss or the string "_clipduration_" (meaning that it will be replaced by the clip duration) 
 
 * Boolean: Can be True or False
 
