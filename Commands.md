@@ -1,3 +1,5 @@
+All commands starts with a keyword and continue by arguments sperated by space.
+
 ## ARGUMENT TYPES
 
 * “Text”: Can be used for text, file names, names. Can include return with \n like in _"this is a new line in the\nmiddle of a string"_
@@ -92,6 +94,8 @@ Load an image scaled (0-1) and create a clip of a given duration
 
 * `ImageSequence dest sourcepattern duration`
 
+Create a video clip from a series of picture matching a pattern like “Seq*.png” with a duration for each picture.
+
 * `ImageSequenceZoomin dest sourcepicpattern durationeach`
 
 Like ImageSequence but with a zoom in effect in addition
@@ -104,8 +108,6 @@ Like ImageSequenceZoomin but with a zoom out effect
 
 Put a logo on source from sourcepic at position, start time and scale
 
-
-Create a video clip from a series of picture matching a pattern like “Seq*.png” with a duration for each picture.
 
 ## AUDIO FUNCTIONS
 
