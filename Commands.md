@@ -328,18 +328,18 @@ Create a time code effect on the video
 
 ## FINAL VIDEO CREATION FUNCTIONS
 
-`AllTogether dest source1 text1 source2 text2…`
+* `AllTogether dest source1 text1 source2 text2…`
 
 Put all video in a same screen with title for each
 
-`Merge dest source1 source2 source3…`
+* `Merge dest source1 source2 source3…`
 
 Merge all video in input (source1 to n) and call it dest. Videos are joined
 
-`MergeAll dest`
+* `MergeAll dest`
 
 Merge all named video into one named dest
 
-`Create source outfile (fps) (codec)`
+* `Create source outfile (fps) (codec)`
 
 Create the final video file from _source_ to _outfile_ with _fps_ and _codec_
