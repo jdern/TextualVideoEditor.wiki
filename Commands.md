@@ -19,7 +19,7 @@ Defines the output video size (width, height)
 
 * `TargetSize resolution (fps)`
 
-Idem, resolution can be 480p/SD/720p/HDR/1080p/HD/2160p/UHD/4320p
+Idem, resolution can be _480p_/_SD_/_720p_/_HDR_/_1080p_/_HD_/_2160p_/_UHD_/_4320p_
 
 * `SetPath path`
 
