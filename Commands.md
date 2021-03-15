@@ -1,3 +1,15 @@
+## ARGUMENT TYPES
+
+* “Text”: Can be used for text, file names, names. Can include return with \n like in "this is a new line in the\nmiddle of a string"
+
+* Position: Can be like (“top”,”left”) or (0,0)
+
+* Time: Can be a value in seconds or a time code hh:mm:ss or clipduration (meaning that it will be replaced by the clip duration) 
+
+* Boolean: Can be True or False
+
+* Color: Can be a color name like “black” or (R,G,B) like (0,255,0)
+
 ## INITIALISATION OF SCRIPT
 * `TargetSize width height (fps)`
 
@@ -29,21 +41,6 @@ Close all video clip, used to generate several videos with one script
 
 Indicate to stop the script here.
 
-## ARGUMENT TYPES
-
-* “Text”: Can be used for text, file names, names. Can include return with \n like in "this is a new line in the\nmiddle of a string"
-
-
-* Position: Can be like (“top”,”left”) or (0,0)
-
-
-* Time: Can be a value in seconds or a time code hh:mm:ss or clipduration (meaning that it will be replaced by the clip duration) 
-
-
-* Boolean: Can be True or False
-
-
-* Color: Can be a color name like “black” or (R,G,B) like (0,255,0)
 
 ## BASIC FUNCTIONS
 * `Load destination filename (start) (end)`
