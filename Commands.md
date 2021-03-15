@@ -1,12 +1,12 @@
 ## ARGUMENT TYPES
 
-* “Text”: Can be used for text, file names, names. Can include return with \n like in "this is a new line in the\nmiddle of a string"
+* “Text”: Can be used for text, file names, names. Can include return with \n like in _"this is a new line in the\nmiddle of a string"_
 
-* Position: Can be like (“top”,”left”) or (0,0)
+* Position: Can be like _(“top”,”left”)_ or _(0,0)_
 
-* Time: Can be a value in seconds or a time code hh:mm:ss or the string "_clipduration_" (meaning that it will be replaced by the clip duration) 
+* Time: Can be a value in seconds or a time code _hh:mm:ss_ or the string "_clipduration_" (meaning that it will be replaced by the clip duration) 
 
-* Boolean: Can be True or False
+* Boolean: Can be _True_ or _False_
 
 * Color: Can be a color name like “black” or (R,G,B) like (0,255,0)
 
