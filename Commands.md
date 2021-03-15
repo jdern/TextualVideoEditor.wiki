@@ -8,7 +8,7 @@
 
 * Boolean: Can be _True_ or _False_
 
-* Color: Can be a color name like “black” or (R,G,B) like (0,255,0)
+* Color: Can be a color name like _“black”_ or _(R,G,B)_ like _(0,255,0)_
 
 ## INITIALISATION OF SCRIPT
 * `TargetSize width height (fps)`
