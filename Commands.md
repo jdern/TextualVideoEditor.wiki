@@ -68,7 +68,7 @@ Store in dest the cropped source video from time start to end
 * `Margin dest source size color opacity`
 
 Add a margin with size thickness, in color and with opacity (0-1)
-![video](https://github.com/jdern/TextualVideoEditor/blob/main/Examples/AllTogether.mp4)
+!video(https://github.com/jdern/TextualVideoEditor/blob/main/Examples/AllTogether.mp4?raw=true)
 * `Scale dest source scale`
 
 Scale the source element from a scale factor between 0 to 1
