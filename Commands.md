@@ -325,6 +325,13 @@ Create a text counting effect
 
 Create a time code effect on the video
 
+* `TextCircleCounter dest source size duration position start end`
+
+Create a chronometer in the form of a completing cicle on source video of a given _size_ (in pixels) for a given _duration_, _position_, _start_ and _end_ position (time) in the source clip
+
+* `TextCircleCounterDown dest source size duration position start end`
+
+Create a count down chronometer in the form of a completing cicle on source video of a given _size_ (in pixels) for a given _duration_, _position_, _start_ and _end_ position (time) in the source clip
 
 ## FINAL VIDEO CREATION FUNCTIONS
 
