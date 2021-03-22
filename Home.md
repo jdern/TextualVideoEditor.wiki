@@ -41,6 +41,8 @@ You will need one or several of the following packages:
 * Numpy: `pip install numpy`
 * gtts: `pip install gTTS`
 * Natsort: `pip install natsort`
+* Cairocffi: `pip install gizeh`
+* Gizeh: `pip install gizeh`
 
 ## Installation of TextualVideoEditor
 
